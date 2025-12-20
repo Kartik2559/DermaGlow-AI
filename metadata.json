@@ -1,0 +1,7 @@
+{
+  "name": "DermaGlow AI",
+  "description": "Advanced AI-powered skin analysis and personalized skincare routine generator.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
